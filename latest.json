@@ -1,19 +1,18 @@
 {
-  "version": "1.1.0",
-  "build": 2,
+  "version": "1.2.0",
+  "build": 3,
   "date": "2026-12-09",
   "notes": [
-    "Settings \u203a About: check for updates and install them without reinstalling",
-    "Reports: Best sellers add up each dish correctly after the app restarts"
+    "On Windows, the program is now called Tendra.exe."
   ],
   "android": {
-    "url": "https://github.com/jeff-my-github/tendra-releases/releases/download/v1.1.0/tendra-1.1.0.apk",
-    "sha256": "ae08b57663c1aaf53e5a3d52dd99b11b8cd4004e42fc941e8ae5b808215185be",
+    "url": "https://github.com/jeff-my-github/tendra-releases/releases/download/v1.2.0/tendra-1.2.0.apk",
+    "sha256": "4e5a040cb0e11e274e43a8d34561217fbc618aa5dcd43d2c5811bce696f2f7b1",
     "size": 78540916
   },
   "windows": {
-    "url": "https://github.com/jeff-my-github/tendra-releases/releases/download/v1.1.0/tendra-windows-1.1.0.zip",
-    "sha256": "ba4cf581248f189a739a6764bf5f97b97291d3a93b5657c599c343cb2f10c487",
-    "size": 21735231
+    "url": "https://github.com/jeff-my-github/tendra-releases/releases/download/v1.2.0/tendra-windows-1.2.0.zip",
+    "sha256": "cb4a9b305b3d046e5ab99ab2e676354e5918438a8ee4dc03d40bb36358286364",
+    "size": 21797645
   }
 }
